@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sri Harini K - Student Portfolio | Web Developer | IoT Enthusiast">
+    <title>Sri Harini K | Student Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-brand">Sri Harini K</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1 class="hero-title">Sri Harini K</h1>
+                    <p class="hero-subtitle">
+                        <span class="typed"></span><span class="cursor">|</span>
+                    </p>
+                    <p class="hero-description">
+                        Passionate about crafting modern web experiences and building innovative IoT solutions. Engineering student, web developer, and tech enthusiast.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="resume.pdf" class="btn btn-secondary" download>Download Resume</a>
+                    </div>
+                    <div class="social-icons">
+                        <a href="https://github.com/sriharini0712" target="_blank" rel="noreferrer" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/sri-harini-k-b038003a2" target="_blank" rel="noreferrer" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="mailto:sriharinik0712@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="profile-card glass">
+                        <img class="profile-placeholder" src="sripic.jpeg" alt="Sri Harini K" />
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-card glass">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Education</h3>
+                    <p><strong>Bachelor of Engineering</strong></p>
+                    <p>Electronics & Communication (In Progress)</p>
+                    <p class="year">Expected: 2025</p>
+                </div>
+                <div class="about-card glass">
+                    <i class="fas fa-bullseye"></i>
+                    <h3>Career Objective</h3>
+                    <p>To leverage my passion for web development and IoT to build scalable solutions that address real-world challenges.</p>
+                </div>
+                <div class="about-card glass">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Location</h3>
+                    <p><strong>India</strong></p>
+                    <p>Open to remote opportunities and internships</p>
+                </div>
+                <div class="about-card glass">
+                    <i class="fas fa-heart"></i>
+                    <h3>Interests</h3>
+                    <ul class="interests-list">
+                        <li>Web Development</li>
+                        <li>IoT Systems</li>
+                        <li>LoRa Technology</li>
+                        <li>Embedded Systems</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>HTML</span>
+                            <span class="skill-level">Expert</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>CSS</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>JavaScript</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 88%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>React</span>
+                            <span class="skill-level">Professional</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend & Languages</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Python</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Java</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>SQL</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 82%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Git & GitHub</span>
+                            <span class="skill-level">Professional</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>IoT & Embedded</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>LoRaWAN</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>ESP32</span>
+                            <span class="skill-level">Professional</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Sensors & IoT</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 78%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>C/C++</span>
+                            <span class="skill-level">Professional</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card glass">
+                    <div class="project-image">
+                        <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="proj1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4F46E5;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="100%" height="100%" fill="url(#proj1)"/>
+                            <circle cx="150" cy="100" r="50" fill="#fff" opacity="0.1"/>
+                        </svg>
+                    </div>
+                    <div class="project-content">
+                        <h3>Mobile-to-LoRa Communication</h3>
+                        <p>Gateway system enabling offline communication between mobile apps and LoRa devices without SIM cards.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">LoRa</span>
+                            <span class="tech-badge">ESP32</span>
+                            <span class="tech-badge">Flutter</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-small">GitHub</a>
+                            <a href="#" class="btn-small">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass">
+                    <div class="project-image">
+                        <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="proj2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#10B981;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="100%" height="100%" fill="url(#proj2)"/>
+                            <circle cx="150" cy="100" r="50" fill="#fff" opacity="0.1"/>
+                        </svg>
+                    </div>
+                    <div class="project-content">
+                        <h3>Military Communication System</h3>
+                        <p>Secure LoRa-based messaging system with encryption for tactical remote area communication.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">LoRa</span>
+                            <span class="tech-badge">AES</span>
+                            <span class="tech-badge">ARM MCU</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-small">GitHub</a>
+                            <a href="#" class="btn-small">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass">
+                    <div class="project-image">
+                        <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="proj3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#06B6D4;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#4F46E5;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="100%" height="100%" fill="url(#proj3)"/>
+                            <circle cx="150" cy="100" r="50" fill="#fff" opacity="0.1"/>
+                        </svg>
+                    </div>
+                    <div class="project-content">
+                        <h3>Web Development Projects</h3>
+                        <p>Modern, responsive web applications built with latest frameworks and best practices.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-small">GitHub</a>
+                            <a href="#" class="btn-small">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass">
+                    <div class="project-image">
+                        <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="proj4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#10B981;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#4F46E5;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="100%" height="100%" fill="url(#proj4)"/>
+                            <circle cx="150" cy="100" r="50" fill="#fff" opacity="0.1"/>
+                        </svg>
+                    </div>
+                    <div class="project-content">
+                        <h3>Internship Projects</h3>
+                        <p>Real-world frontend and automation tools developed during professional internship experience.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">CI/CD</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-small">GitHub</a>
+                            <a href="#" class="btn-small">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="statistics" class="statistics">
+        <div class="container">
+            <h2 class="section-title">Statistics</h2>
+            <div class="stats-grid">
+                <div class="stat-card glass">
+                    <h3 class="stat-number" data-target="12">0</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-card glass">
+                    <h3 class="stat-number" data-target="5">0</h3>
+                    <p>Certifications Earned</p>
+                </div>
+                <div class="stat-card glass">
+                    <h3 class="stat-number" data-target="8">0</h3>
+                    <p>CGPA</p>
+                </div>
+                <div class="stat-card glass">
+                    <h3 class="stat-number" data-target="6">0</h3>
+                    <p>Months Internship</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card glass">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Certifications</h3>
+                    <ul>
+                        <li>Web Development Internship</li>
+                        <li>LoRa Workshop</li>
+                        <li>JavaScript Advanced Course</li>
+                    </ul>
+                </div>
+                <div class="achievement-card glass">
+                    <i class="fas fa-trophy"></i>
+                    <h3>Awards</h3>
+                    <ul>
+                        <li>College IoT Challenge Winner</li>
+                        <li>Best Project Award</li>
+                        <li>Dean's List</li>
+                    </ul>
+                </div>
+                <div class="achievement-card glass">
+                    <i class="fas fa-code"></i>
+                    <h3>Technical Skills</h3>
+                    <ul>
+                        <li>Full-stack Development</li>
+                        <li>IoT Systems Design</li>
+                        <li>Problem Solving</li>
+                    </ul>
+                </div>
+                <div class="achievement-card glass">
+                    <i class="fas fa-star"></i>
+                    <h3>Highlights</h3>
+                    <ul>
+                        <li>GPA: 8.5/10</li>
+                        <li>Published 2 Projects</li>
+                        <li>Open Source Contributor</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card glass">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <a href="mailto:sriharinik0712@gmail.com">sriharinik0712@gmail.com</a>
+                    </div>
+                    <div class="contact-card glass">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <a href="tel:+917010983683">+91 70109 83683</a>
+                    </div>
+                    <div class="contact-card glass">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Location</h3>
+                        <p>Puducherry</p>
+                    </div>
+                </div>
+                <form class="contact-form glass" id="contactForm">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Sri Harini K. All rights reserved.</p>
+            <div class="footer-social">
+                <a href="https://github.com/sriharini0712" target="_blank" rel="noreferrer"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/sri-harini-k-b038003a2" target="_blank" rel="noreferrer"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:sriharinik0712@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
